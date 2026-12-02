@@ -306,7 +306,20 @@ input[type="file"] {
     }
 
 }
+.mensagem-erro {
+    display: block;
+    color: #DC2626;
+    font-size: 12px;
+    margin-top: 4px;
+}
+.formulario__pessoal > label {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
 
-
+.formulario__titulo {
+    margin-bottom: 48px;
+}
 
 
