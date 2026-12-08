@@ -165,6 +165,7 @@ input[type="date"] {
     .formulario {
         width: 100%;
         padding: 40px;
+        height: auto;
     }
 
     .imagens {
@@ -179,9 +180,6 @@ input[type="date"] {
         height: auto;
     }
 
-    .formulario {
-        height: auto;
-    }
 
 }
 
