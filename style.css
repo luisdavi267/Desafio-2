@@ -43,16 +43,6 @@ body {
     gap: 20px;
 }
 
-.voltar__pagina {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    text-decoration: none;
-    color: #57534E;
-    font-size: 16px;
-    margin-bottom: 24px;
-}
-
 h1 {
     font-size: 24px;
     font-weight: 600;
