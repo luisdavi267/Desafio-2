@@ -191,14 +191,6 @@ input[type="date"] {
         padding: 24px;
     }
 
-    .residencial__localizacao {
-        grid-template-columns: 1fr;
-    }
-
-    .trilha {
-        width: 100%;
-    }
-
     .formulario__botoes {
         justify-content: center;
     }
